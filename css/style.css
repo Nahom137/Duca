@@ -151,6 +151,7 @@ header::before {
     font-size: 1.25rem;
     font-weight: 700;
     color: var(--gold);
+    align-self: center;
 }
 
 nav ul {
@@ -417,4 +418,72 @@ blockquote p {
 blockquote p::first-letter {
     font-size: 1.5em;
     color: var(--gold-dark);
+}
+
+
+.trailer {
+    color: white;
+    background-color: #12121f;
+}
+
+.trailer main {
+    text-align: center;
+}
+
+.trailer h1 {
+    color: var(--gold);
+    text-shadow: 2px 2px 4px black;
+}
+
+.trailer h2 {
+    color: white;
+    margin-top: 32px;
+}
+
+.trailer iframe {
+    max-width: 100%;
+    border: 4px solid var(--gold);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.trailer figure {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+}
+
+.trailer figure::before {
+    content: "NEW";
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+    padding: 4px 12px;
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: var(--dark);
+    background-color: var(--gold);
+    border-radius: 20px;
+}
+
+.trailer img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.trailer img {
+    transition: opacity 0.3s ease;
+}
+
+.trailer img:hover {
+    opacity: 0.85;
+}
+
+.trailer figcaption {
+    margin-top: 8px;
+    font-style: italic;
+    color: #cccccc;
 }
